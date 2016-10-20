@@ -4,7 +4,7 @@ In addition to our Readme, this is a step by step guide with screenshots that wi
 
 beame-insta-ssl will get you your very own fully-qualified domain name under the beame subdomain that looks something like this: (https://ypxf72akb6onjvrq.ohkv8odznwh5jpwm.v1.p.beameio.net/insta-ssl) and your very own free SSL certificate (GlobalSign root CA). This will allow you to tunnel securely over HTTP. You can choose to terminate or not to terminate the Transport-Layer Security (TLS), which will be explained below.
 
-**Step 1: Signing up on our SSL-secured website and check your email.**
+**Step 1: Sign up on our SSL-secured website and check your email.**
 
 ![Sign up form beame-insta-ssl](http://www.beame.wiki/wp-content/uploads/2016/10/Screen-Shot-2016-10-17-at-4.37.28-PM.png)
 
@@ -16,18 +16,18 @@ The SSL certificate on the signup form looks like this:
 
 http://www.beame.wiki/wp-content/uploads/2016/10/58e50e7d-6158-42d3-8eed-5904cd94ea95.png
 
-**Step 3: The first thing to do is run npm install -g beame-insta-ssl **
+**Step 3: The first thing to do is run `npm install -g beame-insta-ssl`**
 
 To do that successfully, please make sure you have the following installed:
 
 Nodejs, npm (node package manager) (npm is installed alongside with node)
 
-To see if you have it on Mac, run in Terminal: node  –v
-To see if you have it on Windows, run in Powershell: node  -v
+To see if you have it on Mac, run in Terminal: `node  –v`
+To see if you have it on Windows, run in Powershell: `node  -v`
 
 If the tool is missing, install it by:
 
-Node.js on Mac, in Terminal: brew install node
+Node.js on Mac, in Terminal: `brew install node`
 Node.js on Windows: use the installer from https://nodejs.org/en/download/current/
 
 **Step 4: Then, you can just copy and paste the command in the email to run it. **
@@ -51,13 +51,13 @@ Installing a terminating tunnel:
 
 Use this command with the port of your choosing. In our example, we’re using 8008.
 
-beame-insta-ssl tunnel 8008 http
+`beame-insta-ssl tunnel 8008 http`
 
 **Non-terminating tunnel **
 Non-terminating tunnels are more secure. That’s because we don’t terminate your encryption for you. Meaning, the encryption goes all the way through from the tunnel to the HTTPS website it's going to. This requires that you use beame-insta-ssl in non-terminating mode (simply by designating your DESTINATION_PROTO as HTTPS) Then, install the certificates obtained for you by beame-insta-ssl in your existing server.
 
 In this case, the command will resemble: 
 
-beame-insta-ssl tunnel 192.168.0.200:8443 https –hostname web200.localdomain
+`beame-insta-ssl tunnel 192.168.0.200:8443 https –hostname web200.localdomain`
 
 ![beame-wiki-illustration](http://www.beame.wiki/wp-content/uploads/2016/10/Screen-Shot-2016-10-18-at-4.13.27-PM.png)
