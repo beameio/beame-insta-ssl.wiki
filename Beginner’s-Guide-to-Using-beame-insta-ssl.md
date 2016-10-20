@@ -30,7 +30,7 @@ If the tool is missing, install it by:
 Node.js on Mac, in Terminal: `brew install node`
 Node.js on Windows: use the installer from https://nodejs.org/en/download/current/
 
-**Step 4: Then, you can just copy and paste the command in the email to run it. **
+**Step 4: Then, you can just copy and paste the command in the email to run it.**
 
 Here’s a screenshot of what will come up when the system generates your personal fully-qualified domain name and SSL certificate 
 
