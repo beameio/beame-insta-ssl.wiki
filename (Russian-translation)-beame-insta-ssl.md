@@ -33,16 +33,17 @@ Perl необходим для сборки OpenSSL. Если Perl уже уст
 
 Запустите следующие команды в папке OpenSSL используя "Visual C++ 2015 x64 Native Build Tools Command Prompt"  из директории “C:\Program Files (x86)\Microsoft Visual C++ Build Tools\”:
 
-`perl Configure VC-WIN64A no-asm --prefix=C:\OpenSSL-Win64
-.\ms\do_win64a.bat`
+    perl Configure VC-WIN64A no-asm --prefix=C:\OpenSSL-Win64
+    .\ms\do_win64a.bat
 
-`nmake -f ms\ntdll.mak clean`
-# даже если  "clean" завершится с ошибкой, введите следующие команды
+    nmake -f ms\ntdll.mak clean
+    
+    # даже если  "clean" завершится с ошибкой, введите следующие команды
 
-`nmake -f ms\ntdll.mak`
-`nmake -f ms\ntdll.mak install`
+    nmake -f ms\ntdll.mak
+    nmake -f ms\ntdll.mak install
 
-`npm install -g beame-insta-ssl`
+    npm install -g beame-insta-ssl
 
 В нашем Wiki есть гиды (пока только на английском):
 [Руководство для новичков по beame-insta-ssl со скриншотами](https://github.com/beameio/beame-insta-ssl/wiki/Beginner%E2%80%99s-Guide-to-Using-beame-insta-ssl)
